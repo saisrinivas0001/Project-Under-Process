@@ -1,0 +1,65 @@
+/* General styling for the body */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e0f7fa; /* Sky bluish background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+/* Container for the component to center its contents */
+.under-process-container {
+  text-align: center;
+}
+
+/* Styling for the main image */
+#under-process-img {
+  width: 250px;
+  height: auto;
+  margin-bottom: 20px;
+  margin-left: 80px;
+}
+
+/* Styling for the main heading */
+.under-process-container h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Styling for the subheading */
+.under-process-container h3 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+/* Styling for the GitHub link */
+#git-hub {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #333;
+  background-color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-left: 100px;
+}
+
+#git-hub:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Styling for the GitHub logo within the link */
+#github-img {
+  width: 24px;
+  height: 24px;
+}
